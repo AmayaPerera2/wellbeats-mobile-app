@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/colorBackground"
+    android:orientation="vertical"
+    android:padding="8dp">
+
+    <!-- Header Box with Image + Sentence -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:backgroundTint="@color/colorPrimary"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="6dp"/>
+
+    <!-- Habit Card -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:foreground="?attr/selectableItemBackground"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="6dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#042196F3"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="16dp">
+
+            <!-- Status Circle -->
+            <ImageView
+                android:id="@+id/status_circle"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_marginEnd="12dp"
+                android:contentDescription="Habit status"
+                android:src="@drawable/habit_status_incomplete" />
+
+            <!-- Habit Info -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/text_habit_name"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Hydration"
+                    android:textColor="@color/wb_on_surface"
+                    android:textSize="17sp"
+                    android:textStyle="bold"
+                    tools:text="Drink Water" />
+
+                <TextView
+                    android:id="@+id/text_habit_description"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="3dp"
+                    android:text="8 glasses per day"
+                    android:textColor="@color/wb_on_surface_dim"
+                    android:textSize="14sp"
+                    tools:text="8 glasses per day" />
+            </LinearLayout>
+
+            <!-- Edit Button -->
+            <ImageView
+                android:id="@+id/button_edit_habit"
+                android:layout_width="35dp"
+                android:layout_height="32dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:clickable="true"
+                android:contentDescription="Edit habit"
+                android:focusable="true"
+                android:padding="6dp"
+                android:src="@drawable/img_4" />
+
+            <!-- Delete Button -->
+            <ImageView
+                android:id="@+id/button_delete_habit"
+                android:layout_width="32dp"
+                android:layout_height="34dp"
+                android:layout_marginStart="6dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:clickable="true"
+                android:contentDescription="Delete habit"
+                android:focusable="true"
+                android:padding="6dp"
+                android:src="@drawable/img_5" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+</LinearLayout>

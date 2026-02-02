@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="WaterDropView">
+        <attr name="progressPercent" format="integer" />
+        <attr name="dropBackgroundColor" format="color" />
+        <attr name="fillStartColor" format="color" />
+        <attr name="fillEndColor" format="color" />
+        <attr name="borderColor" format="color" />
+    </declare-styleable>
+</resources>

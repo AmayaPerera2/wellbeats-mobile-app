@@ -1,0 +1,83 @@
+<resources>
+    <string name="app_name">WellBeats</string>
+    <!-- Add Habit Screen -->
+    <string name="title_create_new_habit">Create New Habit</string>
+    <string name="subtitle_build_habits">Build positive habits that stick with you</string>
+    <string name="form_header_habit_details">Habit Details</string>
+
+    <!-- Input Fields -->
+    <string name="hint_habit_name">What habit do you want to build?</string>
+    <string name="helper_habit_name_example">e.g., Drink 8 glasses of water</string>
+    <string name="hint_habit_description">Add a description (optional)</string>
+    <string name="helper_habit_description">Why is this habit important to you?</string>
+
+    <!-- Frequency Selection -->
+    <string name="label_frequency">How often?</string>
+    <string name="frequency_daily">Daily</string>
+    <string name="frequency_weekly">Weekly</string>
+    <string name="frequency_custom">Custom</string>
+
+    <!-- Buttons -->
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_create_habit">Create Habit</string>
+    <string name="btn_add_habit">Add Habit</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_back_button">Navigate back</string>
+    <string name="cd_habit_illustration">Add habit illustration</string>
+    <string name="cd_target_icon">Target icon</string>
+    <string name="cd_description_icon">Description icon</string>
+    <string name="cd_add_icon">Add icon</string>
+
+    <!-- Validation Messages -->
+    <string name="error_habit_name_required">Habit name is required</string>
+    <string name="error_habit_name_too_short">Habit name must be at least 3 characters</string>
+    <string name="error_description_too_long">Description must be less than 150 characters</string>
+
+    <!-- Success Messages -->
+    <string name="success_habit_created">Habit created successfully!</string>
+    <string name="success_habit_updated">Habit updated successfully!</string>
+
+    <!-- General -->
+    <string name="placeholder_habit_name">My New Habit</string>
+    <string name="placeholder_habit_description">This habit will help me achieve my goals</string>
+
+    <!-- Habit Categories (if needed) -->
+    <string name="category_health">Health &amp; Fitness</string>
+    <string name="category_productivity">Productivity</string>
+    <string name="category_learning">Learning</string>
+    <string name="category_lifestyle">Lifestyle</string>
+    <string name="category_mindfulness">Mindfulness</string>
+    <string name="category_other">Other</string>
+
+    <!-- Time Periods -->
+    <string name="period_morning">Morning</string>
+    <string name="period_afternoon">Afternoon</string>
+    <string name="period_evening">Evening</string>
+    <string name="period_anytime">Anytime</string>
+
+    <!-- Progress Labels -->
+    <string name="label_streak">Current Streak</string>
+    <string name="label_completion_rate">Completion Rate</string>
+    <string name="label_total_days">Total Days</string>
+
+    <!-- Dialog Messages -->
+    <string name="dialog_title_confirm_cancel">Discard Changes?</string>
+    <string name="dialog_message_unsaved_changes">You have unsaved changes. Are you sure you want to go back?</string>
+    <string name="dialog_btn_discard">Discard</string>
+    <string name="dialog_btn_keep_editing">Keep Editing</string>
+
+    <!-- Accessibility -->
+    <string name="accessibility_habit_form">Habit creation form</string>
+    <string name="accessibility_frequency_selection">Frequency selection</string>
+
+    <!-- Loading States -->
+    <string name="loading_creating_habit">Creating your habit…</string>
+    <string name="loading_saving_changes">Saving changes…</string>
+
+    <!-- Empty States -->
+    <string name="empty_no_habits">No habits yet</string>
+    <string name="empty_start_building">Start building your first habit!</string>
+
+
+</resources>
